@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1029">
+  <title>DA7RKX0 | Ciberseguridad</title>
+
+  <style>
+    :root {
+      --fondo: #0b1029;
+      --texto: #f6f7ff;
+      --verde: #10c99a;
+      --azul: #0875f9;
+      --rojo: #f12e48;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--texto);
+      background: var(--fondo);
+    }
+
+    header {
+      min-height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    .marca {
+      color: white;
+      font-size: 22px;
+      font-weight: 800;
+      text-decoration: none;
+      letter-spacing: 1px;
+    }
+
+    .marca small {
+      display: block;
+      color: #b9c1d8;
+      font-size: 8px;
+      letter-spacing: 2px;
+      text-align: center;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    nav a {
+      color: #d4d9e8;
+      font-size: 13px;
+      text-decoration: none;
+    }
+
+    nav a:hover { color: var(--verde); }
+
+    .nav-boton, .boton {
+      display: inline-block;
+      padding: 11px 19px;
+      color: #06231e;
+      background: var(--verde);
+      border-radius: 24px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .hero {
+      width: min(1100px, 90%);
+      min-height: 490px;
+      margin: auto;
+      padding: 68px 0 60px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      margin: 12px 0 24px;
+      font-size: clamp(32px, 5vw, 52px);
+      line-height: 1.15;
+    }
+
+    .hero > p {
+      max-width: 650px;
+      margin: 0 auto 25px;
+      color: #bfc7dc;
+      line-height: 1.7;
+    }
+
+    .tarjetas {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+      margin: 54px auto 0;
+      max-width: 850px;
+    }
+
+    .tarjeta {
+      min-height: 185px;
+      padding: 27px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      border-radius: 3px;
+      text-align: left;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, .2);
+    }
+
+    .tarjeta h2 {
+      margin: 0 0 16px;
+      font-size: 20px;
+    }
+
+    .tarjeta p {
+      margin: 0;
+      color: rgba(255,255,255,.85);
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .roja { background: var(--rojo); }
+    .azul { background: var(--azul); }
+
+    .contacto {
+      min-height: 185px;
+      padding: 37px 20px;
+      color: #26334a;
+      background: #fff;
+      text-align: center;
+    }
+
+    .contacto h2 {
+      margin: 0 0 12px;
+      color: #079b75;
+      font-size: 28px;
+    }
+
+    .contacto p {
+      max-width: 650px;
+      margin: 0 auto 22px;
+      color: #778092;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    footer {
+      padding: 20px;
+      color: #b9c1d8;
+      background: var(--fondo);
+      text-align: center;
+      font-size: 13px;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        padding: 17px 0;
+        flex-wrap: wrap;
+      }
+
+      nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      nav a { font-size: 12px; }
+
+      .hero { padding-top: 48px; }
+
+      .tarjetas {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin-top: 36px;
+      }
+
+      .tarjeta {
+        min-height: 150px;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <a class="marca" href="#">DA7RKX0<small>CYBER SECURITY</small></a>
+
+    <nav aria-label="Navegación principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+      <a class="nav-boton" href="#contacto">Contáctanos</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="nosotros">
+      <h1>Protege hoy. Prepárate para mañana.</h1>
+      <p>
+        Ayudamos a proteger tus sistemas, identificar riesgos y mejorar la
+        preparación de tu organización con servicios de ciberseguridad responsables.
+      </p>
+      <a class="boton" href="#contacto">Conoce nuestros servicios</a>
+
+      <div class="tarjetas" id="servicios">
+        <article class="tarjeta roja">
+          <h2>Equipo Rojo</h2>
+          <p>Evaluaciones autorizadas para detectar debilidades dentro de un alcance acordado.</p>
+        </article>
+
+        <article class="tarjeta azul">
+          <h2>Equipo Azul</h2>
+          <p>Revisión de seguridad y recomendaciones para fortalecer tus sistemas.</p>
+        </article>
+
+        <article class="tarjeta azul">
+          <h2>Formación en seguridad</h2>
+          <p>Capacitación práctica para desarrollar hábitos digitales más seguros.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contacto" id="contacto">
+      <h2>Contacto</h2>
+      <p>
+        Hablemos sobre tus necesidades y definamos un alcance legítimo y autorizado.
+      </p>
+      <a class="boton" href="mailto:contacto@ejemplo.com">Enviar correo</a>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="anio"></span> DA7RKX0 Cyber Security · Derechos de autor by Mohamed Attha
+  </footer>
+
+  <script>
+    document.getElementById("anio").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
